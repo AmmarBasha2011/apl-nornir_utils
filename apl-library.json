@@ -1,0 +1,20 @@
+{
+  "name": "nornir_utils",
+  "package": "nornir-utils",
+  "version": "1.0.0",
+  "title": "مكتبة nornir_utils للغة APL",
+  "description": "مكتبة nornir_utils للغة APL. كلمات عربية للغة APL تلف حزمة nornir_utils.",
+  "entry": "nornir_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nornir-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nornir_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nornir_utils"
+}
